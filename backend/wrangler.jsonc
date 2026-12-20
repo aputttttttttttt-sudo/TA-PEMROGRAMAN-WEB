@@ -1,0 +1,6 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "findit-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-12-01"
+}
